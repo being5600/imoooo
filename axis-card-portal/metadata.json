@@ -1,0 +1,6 @@
+{
+  "name": "Axis Card Portal",
+  "description": "Secure credit card management portal for card activation, bill payment, PIN generation, and statement requests.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
